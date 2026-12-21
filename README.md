@@ -12,7 +12,7 @@ Everything people have built for Claude Code and published on GitHub, with what 
 | [Hooks](hooks/) | 102,967 | hook setups in `hooks.json` and `settings.json` |
 | [Repos](repos/) | 490,888 | every repo that holds any of the above |
 
-Start with [TOP.md](TOP.md) for the most installed and most copied.
+Start with [TOP.md](TOP.md) for the most installed and most copied. Monthly write-ups are in [monthly/](monthly/), the latest being [Top 25 Claude Code plugins, December 2026](monthly/2026-12-plugins.md).
 
 ## How to use it
 

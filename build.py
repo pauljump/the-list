@@ -713,7 +713,9 @@ class Build:
             if key in s:
                 out.append(f"| [{title}]({key}/) | {s[key]['entries']:,} | {what} |\n")
         out.append(f"| [Repos](repos/) | {s['repos']['entries']:,} | every repo that holds any of the above |\n\n")
-        out += ["Start with [TOP.md](TOP.md) for the most installed and most copied.\n\n",
+        out += ["Start with [TOP.md](TOP.md) for the most installed and most copied. "
+                "Monthly write-ups are in [monthly/](monthly/), the latest being "
+                "[Top 25 Claude Code plugins, December 2026](monthly/2026-12-plugins.md).\n\n",
                 "## How to use it\n\n",
                 "- **Read it:** each folder has alphabetical pages that GitHub can show, indexed in the folder's README.\n",
                 "- **Take it:** each folder has the same list as CSV. Big lists are split into numbered parts.\n",
